@@ -174,6 +174,12 @@
             <groupId>net.jradius</groupId>
             <artifactId>jradius-dictionary</artifactId>
             <version>1.1.5</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.springframework</groupId>
+                    <artifactId>spring-asm</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
 
         <!-- JRadius Extended, which inlcudes the SSL/TLS protocols -->
@@ -181,6 +187,12 @@
             <groupId>net.jradius</groupId>
             <artifactId>jradius-extended</artifactId>
             <version>1.1.5</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.springframework</groupId>
+                    <artifactId>spring-asm</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
 
         <!-- Force single, specific versions of Apache Commons libraries
