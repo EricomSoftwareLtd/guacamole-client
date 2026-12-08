@@ -105,7 +105,6 @@ map_extensions <<'EOF'
     guacamole-auth-json.........................JSON_
     guacamole-auth-ldap.........................LDAP_
     guacamole-auth-quickconnect.................QUICKCONNECT_
-    guacamole-auth-radius.......................RADIUS_
     guacamole-auth-restrict.....................RESTRICT_
     guacamole-auth-sso/cas......................CAS_
     guacamole-auth-sso/openid...................OPENID_

@@ -78,6 +78,7 @@ FROM tomcat:${TOMCAT_VERSION}-${TOMCAT_JRE}
 
 # Install XMLStarlet for server.xml alterations
 RUN apt-get update -qq \
+    && apt-get upgrade -y \
     && apt-get install -y xmlstarlet \
     && rm -rf /var/lib/apt/lists/* 
 

@@ -88,8 +88,9 @@
                 </exclusion>
 
                 <!--
-                    Exclude vulnerable transitive Spring Framework 5.3.14
-                    and override with latest 5.3.x below.
+                    Exclude vulnerable transitive Spring Framework 5.3.14.
+                    It is only needed by the CAS client's Spring integration,
+                    which Guacamole does not use.
                 -->
                 <exclusion>
                     <groupId>org.springframework</groupId>
@@ -130,20 +131,6 @@
             <groupId>org.bouncycastle</groupId>
             <artifactId>bcpkix-jdk15to18</artifactId>
             <version>1.87</version>
-        </dependency>
-
-        <!-- Spring Framework (override vulnerable 5.3.14 from cas-client-core) -->
-        <dependency>
-            <groupId>org.springframework</groupId>
-            <artifactId>spring-beans</artifactId>
-            <version>5.3.39</version>
-            <scope>provided</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework</groupId>
-            <artifactId>spring-web</artifactId>
-            <version>5.3.39</version>
-            <scope>provided</scope>
         </dependency>
 
         <!-- Guava - Utility Library -->
