@@ -22,7 +22,7 @@ package org.apache.guacamole.log;
 import ch.qos.logback.classic.LoggerContext;
 import ch.qos.logback.classic.joran.JoranConfigurator;
 import ch.qos.logback.core.joran.spi.JoranException;
-import ch.qos.logback.core.util.StatusPrinter;
+import ch.qos.logback.core.util.StatusPrinter2;
 import com.google.inject.AbstractModule;
 import java.io.File;
 import java.io.FileInputStream;
@@ -131,7 +131,7 @@ public class LogModule extends AbstractModule {
             configurator.doConfigure(logbackConfiguration);
 
             // Dump any errors that occur during logback init
-            StatusPrinter.printInCaseOfErrorsOrWarnings(context);
+            new StatusPrinter2().printInCaseOfErrorsOrWarnings(context);
 
         }
         catch (JoranException e) {

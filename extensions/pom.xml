@@ -134,16 +134,5 @@
         
     </dependencies>
 
-    <profiles>
-
-        <!-- Build extensions with LGPL-licensed dependencies only if explicitly requested -->
-        <profile>
-            <id>lgpl-extensions</id>
-            <modules>
-                <module>guacamole-auth-radius</module>
-            </modules>
-        </profile>
-
-    </profiles>
 
 </project>

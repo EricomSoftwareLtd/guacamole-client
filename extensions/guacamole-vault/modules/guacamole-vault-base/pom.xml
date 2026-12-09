@@ -41,6 +41,11 @@
     </parent>
 
     <dependencies>
+        <!-- JSR-305 annotations (javax.annotation.Nonnull, etc.) -->
+        <dependency>
+            <groupId>com.google.code.findbugs</groupId>
+            <artifactId>jsr305</artifactId>
+        </dependency>
 
         <!-- Guacamole Extension API -->
         <dependency>
